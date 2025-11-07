@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %} Index Page {% endblock %}
+
+{% block content %}
+    <p>This the a paragraph in index.html file</p>
+
+<!-- using for loops inside templates -->
+    <ul>
+        {% for item in items %}
+        <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+<!-- examples of if statements -->
+    <ol>
+        {% for name in name_list %}
+            <li {% if name[0] == 'k' %} style="color:red"{% endif %}>{{ name }}</li>
+        {% endfor %}
+    </ol>
+    <a href="{{ url_for('filters') }}">other</a>
+{% endblock %}

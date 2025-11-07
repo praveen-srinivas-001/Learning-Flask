@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %} Other Page {% endblock %}
+
+{% block content %}
+    <h1>Filters</h1>
+    <!-- <p>this is the Other page</p> -->
+    <p>{{ msg }}</p>
+    <p>{{ msg|upper }}</p>
+    <p>{{ msg|lower }}</p>
+    <p>{{ msg|title }}</p>
+    <p>{{ msg|replace('l','L') }}</p>
+    <p>{{ msg|reverse_string }}</p>
+    <p>{{ msg|repeat }}</p>
+    <p>{{ msg|repeat(5) }}</p>
+    <p>{{ msg|alternate_case}}</p>
+
+{% endblock %}
